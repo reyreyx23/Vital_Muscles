@@ -1,2 +1,2 @@
 # Vital_Muscles
-AI-powered Sarcopenia (Muscle Loss) Detection using Machine Learning and Lifestyle Analysis.
+Explainable and Uncertainty-Aware Machine Learning model for non-invasive sarcopenia screening using lifestyle, dietary, and anthropometric data from NHANES.
